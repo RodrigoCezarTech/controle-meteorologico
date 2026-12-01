@@ -1,28 +1,28 @@
-# 🌍 Weather GPS Data Pipeline & API Automation
+# Weather GPS Data Pipeline & API Automation
 
 > Um pipeline de dados de ponta a ponta (End-to-End) que captura a geolocalização via frontend web, armazena os dados de forma ágil utilizando o ecossistema do Google Forms/Sheets e processa/consome dados meteorológicos em tempo real através de uma API em Python.
 
 ---
 
-<h2 align="center">📱 Versão Android</h2>
+<h2 align="center">Versão Android</h2>
 
 <p align="center">
   <img src="imagens/imagem_android.jpeg" width="350">
 </p>
 
-<h2 align="center">💻 Versão Web</h2>
+<h2 align="center">Versão Web</h2>
 
 <p align="center">
   <img src="imagens/imagem_web.jpg" width="850">
 </p>
 
 
-## 🚀 Sobre o Projeto
+## Sobre o Projeto
 Este projeto foi desenvolvido com o objetivo de automatizar a recolha e análise de dados climáticos com base em localizações geográficas específicas. A aplicação integra tecnologias web modernas para recolha de coordenadas de GPS no browser com um script robusto em Python responsável pela limpeza de dados (data cleaning) e consumo da API meteorológica **Open-Meteo**.
 
 ---
 
-## ⚙️ Arquitetura e Fluxo de Dados
+## Arquitetura e Fluxo de Dados
 
 1. **Frontend (GPS & Web):** Uma página web leve e responsiva (hospedada no GitHub Pages) que utiliza a API nativa de geolocalização do navegador.
 2. **Armazenamento (Serverless):** Os dados de latitude, longitude e nome do local são enviados via requisições POST assíncronas diretamente para um formulário/planilha do Google.
@@ -33,7 +33,7 @@ Este projeto foi desenvolvido com o objetivo de automatizar a recolha e análise
 
 ---
 
-## 🛠️ Tecnologias e Ferramentas
+## Tecnologias e Ferramentas
 
 * **Linguagem:** Python 3.x
 * **Manipulação de Dados:** Pandas
@@ -44,7 +44,7 @@ Este projeto foi desenvolvido com o objetivo de automatizar a recolha e análise
 
 ---
 
-## 🔍 Desafios Técnicos & Soluções (Data Cleaning)
+## Desafios Técnicos & Soluções (Data Cleaning)
 Durante a ingestão dos dados vindos da web, identificou-se que valores de coordenadas podiam apresentar inconsistências de formatação regional (ex: múltiplos pontos decimais ou separadores de milhares indesejados, como `-22.913.604`). 
 
 O script foi blindado com tratativas de strings e blocos de segurança (`try-except`) para garantir que os dados sejam higienizados corretamente antes de serem convertidos para `float`, evitando quebra no fluxo de execução da API:
@@ -68,18 +68,18 @@ Aqui tens um modelo de **README.md profissional e de alto nível** ("estilo port
 Podes copiar o código abaixo, colar num arquivo chamado `README.md` no teu repositório e ajustar os links se necessário:
 
 ```markdown
-# 🌍 Weather GPS Data Pipeline & API Automation
+# Weather GPS Data Pipeline & API Automation
 
 > Um pipeline de dados de ponta a ponta (End-to-End) que captura a geolocalização via frontend web, armazena os dados de forma ágil utilizando o ecossistema do Google Forms/Sheets e processa/consome dados meteorológicos em tempo real através de uma API em Python.
 
 ---
 
-## 🚀 Sobre o Projeto
+## Sobre o Projeto
 Este projeto foi desenvolvido com o objetivo de automatizar a recolha e análise de dados climáticos com base em localizações geográficas específicas. A aplicação integra tecnologias web modernas para recolha de coordenadas de GPS no browser com um script robusto em Python responsável pela limpeza de dados (data cleaning) e consumo da API meteorológica **Open-Meteo**.
 
 ---
 
-## ⚙️ Arquitetura e Fluxo de Dados
+## Arquitetura e Fluxo de Dados
 
 1. **Frontend (GPS & Web):** Uma página web leve e responsiva (hospedada no GitHub Pages) que utiliza a API nativa de geolocalização do navegador.
 2. **Armazenamento (Serverless):** Os dados de latitude, longitude e nome do local são enviados via requisições POST assíncronas diretamente para um formulário/planilha do Google.
@@ -90,7 +90,7 @@ Este projeto foi desenvolvido com o objetivo de automatizar a recolha e análise
 
 ---
 
-## 🛠️ Tecnologias e Ferramentas
+## Tecnologias e Ferramentas
 
 * **Linguagem:** Python 3.x
 * **Manipulação de Dados:** Pandas
@@ -101,7 +101,7 @@ Este projeto foi desenvolvido com o objetivo de automatizar a recolha e análise
 
 ---
 
-## 🔍 Desafios Técnicos & Soluções (Data Cleaning)
+## Desafios Técnicos & Soluções (Data Cleaning)
 Durante a ingestão dos dados vindos da web, identificou-se que valores de coordenadas podiam apresentar inconsistências de formatação regional (ex: múltiplos pontos decimais ou separadores de milhares indesejados, como `-22.913.604`). 
 
 O script foi blindado com tratativas de strings e blocos de segurança (`try-except`) para garantir que os dados sejam higienizados corretamente antes de serem convertidos para `float`, evitando quebra no fluxo de execução da API:
@@ -118,7 +118,7 @@ lat = float(lat_str)
 
 ---
 
-## 💻 Como Executar o Projeto
+## Como Executar o Projeto
 
 1. **Clone o repositório:**
 ```bash
@@ -144,7 +144,7 @@ python pipeline_clima.py
 
 ---
 
-## 👨‍💻 Autor
+## Autor
 
 Desenvolvido por **Rodrigo Cézar Amaral**
 
